@@ -41,5 +41,5 @@ createServer(async (req, res) => {
     res.end('Not found');
   }
 }).listen(port, host, () => {
-  console.log(`Quiet Waters is running at http://${host === '0.0.0.0' ? 'localhost' : host}:${port}`);
+  console.log(`Wayne's Wild Catch is running at http://${host === '0.0.0.0' ? 'localhost' : host}:${port}`);
 });

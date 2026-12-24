@@ -1,4 +1,4 @@
-# Quiet Waters
+# Wayne's Wild Catch
 
 A small, relaxing 2D fishing game for phones, played in portrait. Tap to cast, wait
 for a bite, tap to set the hook, then tug at the right moments to land the fish.
@@ -22,6 +22,7 @@ To play on a phone on the same Wi-Fi, run `npm start -- --host 0.0.0.0` and open
 
 ## Controls
 
+- The game opens on a title screen; the first tap starts it.
 - Tap or click anywhere, or press Space/Enter.
 - While waiting, a tap reels the line back in empty.
 - If you miss a bite the line stays in the water and another fish may come along.
@@ -73,7 +74,7 @@ src/render/scene.js        colours and lights for the dusk scene
 src/render/pixel/          pixel buffer, sprite type, the sprites themselves
 src/render/draw/           backdrop, water, boat, tackle, effects
 src/render/light/          global illumination shader, WebGL plumbing, unlit fallback
-src/ui/                    Hud: counter, toast, hints
+src/ui/                    Hud: counter, toast, hints; TitleScreen
 tests/                     logic tests
 tools/serve.mjs            local static server
 ```

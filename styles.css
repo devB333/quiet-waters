@@ -53,6 +53,65 @@ body {
   inset: 0;
   pointer-events: none;
   color: var(--ink);
+  transition: opacity 0.5s ease;
+}
+
+#stage.on-title #hud {
+  opacity: 0;
+}
+
+/* Title screen: sits over the scene until the first tap. */
+#title {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: var(--ink);
+  text-align: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease, visibility 0s linear 0.5s;
+}
+
+#stage.on-title #title {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.5s ease;
+}
+
+/* Sized from the stage width, which is min(100vw, 60vh). */
+#title h1 {
+  margin: 0;
+  padding-top: calc(env(safe-area-inset-top, 0px) + 11vh);
+  padding-top: calc(env(safe-area-inset-top, 0px) + 11dvh);
+  font-size: min(15vw, 9vh);
+  font-size: min(15vw, 9dvh);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-shadow: 0 0.07em 0 rgba(20, 18, 46, 0.85);
+}
+
+#title h1 span {
+  display: block;
+}
+
+#title .wild {
+  color: var(--good);
+}
+
+#start {
+  position: absolute;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 9%);
+  left: 0;
+  right: 0;
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 0 rgba(20, 18, 46, 0.7);
+  animation: breathe 2.6s ease-in-out infinite;
 }
 
 #counter {
@@ -133,7 +192,8 @@ body {
 
 @media (prefers-reduced-motion: reduce) {
   #counter.bump,
-  #hint.show {
+  #hint.show,
+  #start {
     animation: none;
   }
 }
