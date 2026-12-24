@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#1a204c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>Quiet Waters</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="stage" aria-label="Fishing game. Tap to cast, then tap again when a fish bites.">
+    <canvas id="scene"></canvas>
+
+    <div id="hud">
+      <div id="counter" aria-label="Fish caught">
+        <svg viewBox="0 0 28 16" width="26" height="15" aria-hidden="true">
+          <path d="M27 2 L19.5 8 L27 14 Q25 8 27 2 Z" fill="currentColor"/>
+          <ellipse cx="11" cy="8" rx="11" ry="6.2" fill="currentColor"/>
+          <circle cx="5" cy="6.3" r="1.2" fill="#1a183a"/>
+        </svg>
+        <span id="count">0</span>
+      </div>
+      <div id="toast" role="status" aria-live="polite"></div>
+      <div id="hint" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
